@@ -1,0 +1,215 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
+
+.web__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+    background-color: #eef2f7;
+}
+
+.task__container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 520px); /*Entender*/
+    max-height: calc(100vh - 48px); /*Entender*/
+    padding: 24px;
+    background-color: #fff;
+    border: 1px solid #d9e2ec;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(15,23,42,0.10);
+}
+
+header{
+    width: 100%;
+}
+
+h1{
+    margin-bottom: 16px;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    line-height: 1.1; /*Entender*/
+    text-align: center;
+}
+
+.input__secction{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.input__secction input{
+    flex: 1; /*Entender*/
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.input__secction button{
+    cursor: pointer;
+    min-height: 41px;
+    padding: 0 14px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    white-space: nowrap; /*Entender*/
+}
+
+.input__secction button:hover,
+.input__secction button:focus-visible{
+    background-color: #0068d9;
+}
+
+.tasksList__container{
+    width: 100%;
+    padding-top: 20px;
+    overflow-y: auto;
+}
+
+.tasks__list li{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 8px 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    list-style: none;
+}
+
+.tasks__list p{
+    overflow-wrap: anywhere; /*Entender*/
+}
+
+.tasks__list li:hover{
+    background-color: #f8fafc;
+}
+
+.task__menu-button{
+    display: inline-grid;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+}
+
+.task__menu-button:hover,
+.task__menu-button:focus-visible{
+    background-color: rgba(15,23,42,0.08);
+}
+
+.li__options{
+    display: flex;
+    width: 120px;
+    padding: 4px;
+    background-color: #fff;
+    border: 1px solid #d9e2ec;
+    box-shadow: 0 16px 32px rgba(15,23,42,0.16);
+    position: absolute;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    border-radius: 5px;
+}
+
+.bx{
+    font-size: 20px;
+    color: #888;
+    position: relative;
+    z-index: 12;
+}
+
+.task__menu-button:hover .bx,
+.task__menu-button:focus-visible .bx{
+    color: #000;
+}
+
+.li__options button{
+    padding: 8px;
+    margin-bottom: 4px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+}
+
+.li__options button:hover{
+    background-color: #e0e0e0;
+}
+
+.li__option--active{
+    background-color: #007BFF;
+    color: #fff;
+}
+
+.li__option--active .bx{
+    color: #fff;
+}
+
+li.priority{
+    background-color: #007BFF;
+    color: #fff;
+}
+
+li.priority:hover{
+    background-color: #0068d9;
+}
+
+li.priority .task__menu-button .bx{
+    color: #fff;
+}
+
+li textarea{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: transparent;
+    width: 100%;
+    min-height: 32px;
+    outline: transparent;
+    resize: none;
+    border: none;
+    overflow-y: auto;
+}
+
+@media (max-width: 420px) {
+    .web__container{
+        padding: 12px;
+    }
+
+    .task__container{
+        padding: 18px;
+    }
+
+    .input__secction{
+        align-items: stretch; /*Entender*/
+        flex-direction: column;
+    }
+}

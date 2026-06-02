@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenedor de tareas</title>
+    <link rel="stylesheet" href="1-tray.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="web__container">
+        <div class="task__container">
+            <header>
+                <h1>Contenedor de tareas</h1>
+                <div class="input__secction">
+                    <input type="text" id="taskInput" placeholder="Escribe una tarea" autocomplete="off">
+                    <button id="addTaskButton" type="button">Agregar</button>
+                </div>
+            </header>
+            <main class="tasksList__container">
+                <ul id="taskList" class="tasks__list"></ul>
+            </main>
+        </div>
+    </div>
+    <script type="module" src="ControllerTS/controller.js"></script>
+</body>
+</html>
